@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgis/postgis:15-3.3
+    container_name: lews_db
+    environment:
+      POSTGRES_USER: lews_user
+      POSTGRES_PASSWORD: lews_password
+      POSTGRES_DB: lews_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
