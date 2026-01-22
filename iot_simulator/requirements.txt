@@ -1,0 +1,2 @@
+# LEWS IoT Simulator Requirements
+aiohttp==3.9.1
