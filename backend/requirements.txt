@@ -5,7 +5,7 @@ sqlalchemy==2.0.23
 geoalchemy2==0.14.2
 psycopg2-binary==2.9.9
 pydantic==2.5.0
-python-multipart==0.0.6
+python-multipart==0.0.22
 aiohttp==3.9.1
 paho-mqtt==1.6.1
 
